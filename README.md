@@ -1,18 +1,17 @@
-> **⏸️ 暂停维护** · 最近提交：2026-05-14（约 4 个月前）
->
-> 本仓库为上游作品收集仓库的 **fork**，仅作留档、不主动跟进上游更新；作品版权归各小组所有。
-
 <div align="center">
 
 # 技能节作品收集仓库
 
-**11 个小组参赛作品的统一提交与归档**
-
-![Groups](https://img.shields.io/badge/小组-11%20个-22d3ee?style=flat-square) ![fork](https://img.shields.io/badge/类型-fork%20留档-6b7280?style=flat-square)
-
 **简体中文** · [English](README.en.md)
 
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3%20%C2%B7%20%E5%AE%9E%E9%AA%8C%E7%8F%AD%E9%A1%B9%E7%9B%AE-6e7681?style=flat-square) ![Groups](https://img.shields.io/badge/%E5%B0%8F%E7%BB%84-11%20%E4%B8%AA-22d3ee?style=flat-square) ![Fork](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-Fork%20%E7%95%99%E6%A1%A3-6b7280?style=flat-square)
+
+**技能节 11 个参赛小组作品的统一提交与归档仓库（Fork 存档）**
+
 </div>
+
+> [!WARNING]
+> **维护状态：已归档 · 实验班项目（Archived · 25IFIEC）** — 深圳城市职业学院 25 级「智能·创造者创新实验班」课程/参赛留档项目，现已只读归档。核心主力项目请见 [Fish-under-sea 主页](https://github.com/Fish-under-sea)。
 
 ---
 

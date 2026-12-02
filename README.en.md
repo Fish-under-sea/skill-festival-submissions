@@ -1,18 +1,17 @@
-> **⏸️ Paused** · Last commit: 2026-05-14 (about 4 months ago)
->
-> This repository is a **fork** of an upstream submission-collection repository, kept for the record only and not actively tracking upstream; copyright in the works belongs to each team.
-
 <div align="center">
 
 # Skill Festival Submissions Repository
 
-**Unified submission and archiving of 11 teams' competition entries**
-
-![Groups](https://img.shields.io/badge/groups-11-22d3ee?style=flat-square) ![fork](https://img.shields.io/badge/type-fork%20archive-6b7280?style=flat-square)
-
 [简体中文](README.md) · **English**
 
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3%20%C2%B7%20%E5%AE%9E%E9%AA%8C%E7%8F%AD%E9%A1%B9%E7%9B%AE-6e7681?style=flat-square) ![Groups](https://img.shields.io/badge/groups-11-22d3ee?style=flat-square) ![Fork](https://img.shields.io/badge/type-fork%20archive-6b7280?style=flat-square)
+
+**Unified submission and archiving repository for 11 Skill Festival competition teams (Fork archive)**
+
 </div>
+
+> [!WARNING]
+> **Maintenance Status: Archived · 25IFIEC Coursework** — Archived coursework / competition project from the Class of 2025 Smart Creator Experimental Class (25IFIEC), kept read-only for reference. For flagship projects, visit [Fish-under-sea](https://github.com/Fish-under-sea).
 
 ---
 
